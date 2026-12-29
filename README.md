@@ -1,6 +1,6 @@
 # YQI AI Examples
 
-**One API key, 62 models, copy-paste examples** — Claude Code, Cursor, Cline and SDK setups for [YQI AI](https://api.yqiai.ai?utm_source=github&utm_medium=readme&utm_campaign=examples), pay per token from ×0.67 of official list prices.
+**One API key, 100+ models, copy-paste examples** — Claude Code, Cursor, Cline and SDK setups for [YQI AI](https://api.yqiai.ai?utm_source=github&utm_medium=readme&utm_campaign=examples), pay per token from ×0.67 of official list prices.
 
 ![YQI AI Examples](assets/hero.png)
 
@@ -37,7 +37,7 @@ All examples read the key from the `YQIAI_API_KEY` environment variable. Never c
 
 ## Why YQI AI
 
-- **62 models, one key** — Claude, GPT, Gemini, DeepSeek and more; switch by changing the `model` string
+- **100+ models, one key** — Claude, GPT, Gemini, DeepSeek and more; switch by changing the `model` string
 - **One Base URL** — `https://api.yqiai.ai/v1` (OpenAI-compatible) + Anthropic-compatible endpoint for Claude Code
 - **Pay per token from ×0.67** of official list prices — compare first: [AI API Cost Calculator](https://ai-api-cost-calc.pages.dev/)
 - **Start small** — ¥10 minimum top-up, unused balance refundable, packages from ¥99, no auto-renewal
@@ -55,7 +55,7 @@ Sign up: https://api.yqiai.ai?utm_source=github&utm_medium=readme&utm_campaign=e
 
 ## 繁體中文
 
-YQI AI 官方範例庫：一個 Key 用 62 個模型（Claude / GPT / Gemini / DeepSeek 等），Base URL `https://api.yqiai.ai/v1`，同時支援 OpenAI 與 Anthropic 相容格式。按 token 計費、×0.67 起，¥10 起儲值、未用餘額可退，套餐 ¥99 起不自動續費。加入 QQ 群 **1036990067** 領 $10 試用額度。服務僅限中國大陸以外地區用戶。先算成本再決定：[AI API 成本計算器](https://ai-api-cost-calc.pages.dev/)。註冊：https://api.yqiai.ai?utm_source=github&utm_medium=readme&utm_campaign=examples
+YQI AI 官方範例庫：一個 Key 用 100+ 個模型（Claude / GPT / Gemini / DeepSeek 等），Base URL `https://api.yqiai.ai/v1`，同時支援 OpenAI 與 Anthropic 相容格式。按 token 計費、×0.67 起，¥10 起儲值、未用餘額可退，套餐 ¥99 起不自動續費。加入 QQ 群 **1036990067** 領 $10 試用額度。服務僅限中國大陸以外地區用戶。先算成本再決定：[AI API 成本計算器](https://ai-api-cost-calc.pages.dev/)。註冊：https://api.yqiai.ai?utm_source=github&utm_medium=readme&utm_campaign=examples
 
 ## Related
 
